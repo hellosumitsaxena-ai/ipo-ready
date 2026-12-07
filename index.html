@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Is Your Company IPO-Ready? | Webinar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+      <a href="#overview" class="logo">.IPOReady</a>
+
+      <button type="button" class="menu-btn" id="menuBtn" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#overview">Overview</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#register">Webinar</a>
+        <a href="#register">Contact</a>
+      </div>
+
+      <a href="#register" class="btn btn-lime nav-cta">Register</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="overview">
+      <div class="hero-text">
+        <div class="badge">
+          <span class="dot"></span>
+          Free webinar for founders
+        </div>
+
+        <h1>
+          Is your company <span class="highlight">IPO-ready?</span>
+          <span class="sparkle">&#10022;</span>
+        </h1>
+
+        <p class="hero-desc">
+          Find out what investors, bankers and regulators expect before you list. Clear, practical guidance to help your company prepare for the stock market.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#register" class="btn btn-dark">Reserve my seat</a>
+          <a href="#benefits" class="btn btn-outline">What you'll learn</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <span class="visual-sparkle top-right">&#10022;</span>
+        <span class="visual-sparkle bottom-left">&#10022;</span>
+
+        <div class="hex-badge">
+          <div class="hex-inner"></div>
+        </div>
+
+        <div class="phone-card">
+          <div class="phone-notch"></div>
+
+          <div class="phone-top">
+            <span>IPO Checklist</span>
+            <span class="phone-menu-dot"></span>
+          </div>
+
+          <div class="mini-chart">
+            <div class="bar red" style="height: 22px;"></div>
+            <div class="bar green" style="height: 36px;"></div>
+            <div class="bar red" style="height: 26px;"></div>
+            <div class="bar green" style="height: 48px;"></div>
+            <div class="bar green" style="height: 42px;"></div>
+            <div class="bar green" style="height: 62px;"></div>
+          </div>
+
+          <ul class="phone-list">
+            <li><span class="tick">&#10003;</span> Audited financials</li>
+            <li><span class="tick">&#10003;</span> Board governance</li>
+            <li><span class="tick">&#10003;</span> Compliance review</li>
+            <li class="muted"><span class="tick pending"></span> Merchant banker</li>
+          </ul>
+
+          <div class="phone-bar">
+            <span class="active-pill"></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+
+        <div class="ipo-coin">IPO</div>
+      </div>
+    </header>
+
+    <!-- Benefits Section -->
+    <section class="benefits" id="benefits">
+      <h2>What you will <span class="highlight">take away</span></h2>
+
+      <div class="cards">
+        <div class="card">
+          <div class="icon-circle">&#10003;</div>
+          <h3>IPO readiness checklist</h3>
+          <p>Check your financials, governance and compliance against listing standards.</p>
+        </div>
+
+        <div class="card dark">
+          <div class="icon-circle bars-icon">
+            <span></span><span></span><span></span>
+          </div>
+          <h3>Valuation insights</h3>
+          <p>Understand how investors value a growing company and how an issue is priced.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon-circle">&#128172;</div>
+          <h3>Expert Q&amp;A</h3>
+          <p>Ask bankers, auditors and legal advisers the questions that matter to you.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section class="register" id="register">
+      <div class="register-info">
+        <h2>Reserve your <span>free seat</span></h2>
+        <p class="register-lead">Fill in the form and we will email you the joining details.</p>
+
+        <ul class="perks">
+          <li>Free to attend</li>
+          <li>Practical, jargon-free guidance</li>
+          <li>Ask your questions live</li>
+        </ul>
+      </div>
+
+      <form class="form-box" id="registerForm" novalidate>
+        <div class="field">
+          <label for="fullName">Full name</label>
+          <input type="text" id="fullName" placeholder="e.g. Asha Verma">
+          <p class="error" id="fullNameError"></p>
+        </div>
+
+        <div class="field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" placeholder="you@company.com">
+          <p class="error" id="emailError"></p>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" maxlength="10" placeholder="10-digit mobile number">
+          <p class="error" id="phoneError"></p>
+        </div>
+
+        <div class="field">
+          <label for="company">Company name</label>
+          <input type="text" id="company" placeholder="Your company">
+          <p class="error" id="companyError"></p>
+        </div>
+
+        <div class="field">
+          <label class="checkbox-label" for="consent">
+            <input type="checkbox" id="consent">
+            <span>I agree to be contacted about this webinar and consent to my details being stored.</span>
+          </label>
+          <p class="error" id="consentError"></p>
+        </div>
+
+        <button type="submit" class="btn btn-lime submit-btn">Register now</button>
+
+        <div class="success" id="successMsg">
+          Thank you! You're registered. Check your email for the joining link.
+        </div>
+      </form>
+    </section>
+
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
